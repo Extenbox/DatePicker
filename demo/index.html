@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Extenbox DatePicker demo</title>
+  <link rel="stylesheet" href="../src/styles.css">
+  <style>body{font-family:Tahoma,Arial,sans-serif;background:#f6f7fa;padding:40px}.demo{max-width:520px;margin:auto;background:white;padding:28px;border-radius:18px}label{display:block;margin:0 0 12px}</style>
+</head>
+<body>
+  <main class="demo">
+    <h1>Extenbox DatePicker</h1>
+    <label for="date">انتخاب تاریخ</label>
+    <div id="date"></div>
+    <p id="output" aria-live="polite"></p>
+  </main>
+  <script type="module">
+    import ExtenboxDatePicker from "../src/index.js";
+    new ExtenboxDatePicker("#date", {
+      calendar: "jalali",
+      design: "datetoyear",
+      mode: "step",
+      locale: "fa-IR",
+      onChange(date) {
+        document.querySelector("#output").textContent = date.toLocaleDateString("fa-IR");
+      }
+    });
+  </script>
+</body>
+</html>
