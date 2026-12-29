@@ -1,0 +1,9 @@
+.ex-date-picker{position:relative;display:inline-block;min-width:240px;font-family:inherit;color:#20242b}
+.ex-date-picker input{box-sizing:border-box;width:100%;padding:11px 13px;border:1px solid #d5d9e0;border-radius:10px;background:#fff;color:inherit;font:inherit;cursor:pointer}
+.exdp-panel{position:absolute;z-index:1000;top:calc(100% + 7px);inset-inline-start:0;width:min(320px,90vw);padding:14px;border:1px solid #e3e6eb;border-radius:14px;background:#fff;box-shadow:0 12px 36px #1720331c}
+.exdp-panel[hidden]{display:none}.exdp-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.exdp-head button,.exdp-grid button{font:inherit;border:0;background:#f4f6f8;color:inherit;border-radius:9px;min-height:38px;padding:7px 10px;cursor:pointer}
+.exdp-head button:disabled,.exdp-grid button:disabled{opacity:.35;cursor:not-allowed}
+.exdp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.exdp-grid button:hover:not(:disabled){background:#e8edf5}.exdp-grid button.is-selected{background:#263f70;color:#fff}
+.exdp-foot{margin-top:12px;padding-top:10px;border-top:1px solid #edf0f3;font-size:12px;color:#727987}
