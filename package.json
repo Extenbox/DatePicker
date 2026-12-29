@@ -6,10 +6,28 @@
   "main": "./src/index.js",
   "module": "./src/index.js",
   "exports": {
-    ".": { "import": "./src/index.js" },
-    "./styles.css": "./src/styles.css"
+    ".": {
+      "import": "./src/index.js"
+    },
+    "./styles.css": "./src/styles.css",
+    "./datepicker.js": "./dist/datepicker.js",
+    "./datepicker.css": "./src/styles.css"
   },
-  "files": ["src", "README.md", "LICENSE"],
-  "keywords": ["date-picker", "jalali", "persian-calendar", "gregorian", "datetime"],
-  "license": "MIT"
+  "files": [
+    "src",
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "date-picker",
+    "jalali",
+    "persian-calendar",
+    "gregorian",
+    "datetime"
+  ],
+  "license": "MIT",
+  "unpkg": "./dist/datepicker.js",
+  "jsdelivr": "./dist/datepicker.js",
+  "browser": "./dist/datepicker.js"
 }
