@@ -1,0 +1,15 @@
+{
+  "name": "@extenbox/date-picker",
+  "version": "0.1.0",
+  "description": "Extensible Jalali and Gregorian date/time picker with pluggable modes and designs.",
+  "type": "module",
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "exports": {
+    ".": { "import": "./src/index.js" },
+    "./styles.css": "./src/styles.css"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "keywords": ["date-picker", "jalali", "persian-calendar", "gregorian", "datetime"],
+  "license": "MIT"
+}
