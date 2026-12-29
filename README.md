@@ -56,3 +56,34 @@ This is the first development release. The step picker is implemented. The other
 ## Browser support
 
 Requires a modern browser with ES modules and `Intl.DateTimeFormat` Persian-calendar support.
+
+
+## Use directly in HTML (no npm)
+
+The standalone browser build is available at `dist/datepicker.js`. It includes the styles and automatically initializes elements carrying the `datepicker` attribute.
+
+```html
+<div datepicker
+     data-calendar="jalali"
+     data-design="datetoyear"
+     data-mode="step"></div>
+<script src="./dist/datepicker.js"></script>
+```
+
+Supported data attributes: `data-calendar`, `data-design`, `data-mode`, `data-locale`, `data-direction`, and `data-placeholder`.
+
+You can also initialize manually after loading the script:
+
+```html
+<div id="date"></div>
+<script src="./dist/datepicker.js"></script>
+<script>
+  const picker = new ExtenboxDatePicker("#date", {
+    calendar: "jalali",
+    design: "datetoyear",
+    mode: "step"
+  });
+</script>
+```
+
+The global `ExtenboxDatePicker` constructor, `ExtenboxDatePicker.init(element)`, and `ExtenboxDatePicker.initAll()` are exposed for classic scripts. No ES modules, npm, or bundler are required for this usage.
